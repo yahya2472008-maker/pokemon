@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pokémon Info</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <h1>⚡ Pokémon Info</h1>
+            <p>Temukan informasi Pokémon favoritmu</p>
+        </div>
+    </header>
+
+
+    <!-- SEARCH -->
+    <main class="container">
+
+        <section class="search-box">
+            <h2>Cari Pokémon</h2>
+
+            <div class="search-form">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Contoh: pikachu"
+                >
+
+                <button id="searchButton">
+                    🔍 Cari
+                </button>
+
+                <button id="showAllButton">
+                    📋 Semua
+                </button>
+            </div>
+        </section>
+
+
+        <!-- STATUS -->
+        <p id="loading" class="loading">
+            Memuat data Pokémon...
+        </p>
+
+        <p id="errorMessage" class="error"></p>
+
+
+        <!-- DETAIL POKEMON -->
+        <section id="pokemonDetail" class="pokemon-detail">
+        </section>
+
+
+        <!-- DAFTAR POKEMON -->
+        <section>
+            <h2 class="section-title">
+                Daftar Pokémon
+            </h2>
+
+            <div
+                id="pokemonContainer"
+                class="pokemon-container">
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            Pokémon Info © 2026 |
+            Data dari PokeAPI
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
